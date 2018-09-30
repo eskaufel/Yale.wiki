@@ -36,7 +36,7 @@ var result = instance.GetResult("b");
 instance.SetValue("a", 15);
 result = instance.GetResult("b"); // result == 30
 ```
-More advanced examples are available [Examples](examples)
+More advanced examples are available [examples](examples).
 
 ## License
 [MIT License](../blob/master/LICENSE)
