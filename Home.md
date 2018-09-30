@@ -6,7 +6,7 @@ Like other expression frameworks Yale evaluates string expressions like `sqrt(a^
 Yale is based on [Flee](https://github.com/mparlak/Flee) with the intent to modernize and simplify the source code and usage of the library. Yale uses the same grammar and compiler; however, the functionality does not match.
 If you have worked with Flee you can look at [Differences between Flee and Yale](flee) to see what is the difference.
 
-## What is the state of Yale
+## What is the state of Yale?
 Yale is in alpha and breaking changes should be expected. However most of the current work is focused on stabilization and bugfixes. It should be safe for small applications and demos. Any bugs reported will be prioritized and feedback would be appreciated.
 
 ## When would I use Yale?
