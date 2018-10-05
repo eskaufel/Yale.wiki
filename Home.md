@@ -18,7 +18,7 @@ If you have worked with Flee you can look at [differences between Flee and Yale]
 * Use of the well known Flee grammar
 
 ## When would I use Yale?
-The use cases for Yale is very wide, but not obvious when one has never used a library like this. The library is suited for everything from states in boot frameworks to applications that need advances rules with a high level of dependencies that can be change at run-time.
+The use cases for Yale is very wide, but not obvious when one has never used a library like this. The library is suited for everything from states in bot frameworks to applications that need advances rules with a high level of dependencies that can be change at run-time.
 
 ## What is the state of Yale?
 Yale is in alpha and breaking changes should be expected. However most of the current work is focused on stabilization and bug-fixes. It should be safe for small applications and demos. Any bugs reported will be prioritized and feedback would be appreciated.
