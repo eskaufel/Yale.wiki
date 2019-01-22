@@ -1,4 +1,4 @@
-When instance objects that implements [INotifyPropertyChanged](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.inotifypropertychanged?view=netframework-4.7.2) are added as a value in the compute instance the results from expressions that depend on the instance will automatically recalculate.
+When a object that implement [INotifyPropertyChanged](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.inotifypropertychanged?view=netframework-4.7.2) are added as a value in the compute instance the results from expressions that depend on that object will automatically recalculate.
 
 ```csharp
 class TestClass : INotifyPropertyChanged
