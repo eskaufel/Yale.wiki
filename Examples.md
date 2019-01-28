@@ -1,5 +1,3 @@
-To be written... 
-
 The best source for examples at the moment is the test project. 
 
 [Recalculate when an instance value changes](./Recalculate%20instance%20value)
